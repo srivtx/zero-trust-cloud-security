@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zero-trust-cloud-security"
+version = "1.0.0"
+description = "Zero-Trust API Security Gateway (JWT/RBAC/HMAC/OWASP/TLS) and Cloud IAM & Posture Auditor in Python"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
